@@ -1,0 +1,36 @@
+{
+  "all_exact": true,
+  "failures": [],
+  "trials": [
+    {
+      "ar": {
+        "warmup_exact": true,
+        "exact": 8,
+        "requests": 8,
+        "wall_us": 9226472,
+        "tokens": 192
+      },
+      "fixed": {
+        "warmup_exact": true,
+        "exact": 8,
+        "requests": 8,
+        "wall_us": 6548021,
+        "tokens": 192
+      },
+      "adaptive": {
+        "warmup_exact": true,
+        "exact": 8,
+        "requests": 8,
+        "wall_us": 6951030,
+        "tokens": 192
+      },
+      "feedback": {
+        "warmup_exact": true,
+        "exact": 8,
+        "requests": 8,
+        "wall_us": 6862139,
+        "tokens": 192
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "lookahead_bench": "87270360344f4cdd4e375056d474f2f100bed399191835e0307de3613b78c92c",
+  "prompts.tsv": "da5bc95265ac5cae3ae5f786d4ff9b67fa11853797ac7c094f980b5f22e7dfc2",
+  "model/config.json": "b793eb8b0a2f97d3e70747d164ee5cd77f4d33e4a97fbc6dd7bbf0bcbb7e197b",
+  "model/llm.mnn": "81bf8a623eeda0128be91bfaf1663bf8fbadbe0d3222a1990d12a7929880f019",
+  "model/llm_config.json": "546d4256db2b055e19079d18d48f7ca03a33bc760f8cf47e23d025df98300df0",
+  "model/tokenizer.mtok": "259f6da772b8c3535a778455f3820f529d8ed8cc8c854d14b799917ed8d319d0",
+  "model/llm.mnn.weight": "47395a161f60e9aede2d86966a4067b388bdecd2759443ec2c8402b38e3442cd"
+}

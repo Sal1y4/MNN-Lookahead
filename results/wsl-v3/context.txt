@@ -1,0 +1,42 @@
+PASS ngram: short history, incremental vs rebuild, both rules, token zero
+--- text ---
+PASS ar tokens=24 first=284 exact=1 bytes(decoded,stream,context)=96,96,96 gen=24 all=57 kv=57 status=2
+PASS ar no-stream
+PASS ar single-step
+PASS fixed tokens=24 first=284 exact=1 bytes(decoded,stream,context)=96,96,96 gen=24 all=57 kv=57 status=2
+PASS fixed no-stream
+PASS fixed single-step
+PASS adaptive tokens=24 first=284 exact=1 bytes(decoded,stream,context)=96,96,96 gen=24 all=57 kv=57 status=2
+PASS adaptive no-stream
+PASS adaptive single-step
+PASS feedback tokens=24 first=284 exact=1 bytes(decoded,stream,context)=96,96,96 gen=24 all=57 kv=57 status=2
+PASS feedback no-stream
+PASS feedback single-step
+--- chunk ---
+PASS ar tokens=1 first=5694 exact=1 bytes(decoded,stream,context)=4,4,4 gen=1 all=34 kv=34 status=2
+PASS fixed tokens=1 first=5694 exact=1 bytes(decoded,stream,context)=4,4,4 gen=1 all=34 kv=34 status=2
+PASS adaptive tokens=1 first=5694 exact=1 bytes(decoded,stream,context)=4,4,4 gen=1 all=34 kv=34 status=2
+PASS feedback tokens=1 first=5694 exact=1 bytes(decoded,stream,context)=4,4,4 gen=1 all=34 kv=34 status=2
+--- resume ---
+PASS ar tokens=5 first=284 exact=1 bytes(decoded,stream,context)=5,10,5 gen=5 all=37 kv=37 status=1
+PASS ar no-stream
+PASS fixed tokens=5 first=284 exact=1 bytes(decoded,stream,context)=5,10,5 gen=5 all=37 kv=37 status=1
+PASS fixed no-stream
+PASS adaptive tokens=5 first=284 exact=1 bytes(decoded,stream,context)=5,10,5 gen=5 all=37 kv=37 status=1
+PASS adaptive no-stream
+PASS feedback tokens=5 first=284 exact=1 bytes(decoded,stream,context)=5,10,5 gen=5 all=37 kv=37 status=1
+PASS feedback no-stream
+--- first ---
+PASS ar tokens=1 first=284 exact=1 bytes(decoded,stream,context)=0,5,0 gen=1 all=33 kv=33 status=1
+PASS fixed tokens=1 first=284 exact=1 bytes(decoded,stream,context)=0,5,0 gen=1 all=33 kv=33 status=1
+PASS adaptive tokens=1 first=284 exact=1 bytes(decoded,stream,context)=0,5,0 gen=1 all=33 kv=33 status=1
+PASS feedback tokens=1 first=284 exact=1 bytes(decoded,stream,context)=0,5,0 gen=1 all=33 kv=33 status=1
+--- middle ---
+PASS ar tokens=3 first=284 exact=1 bytes(decoded,stream,context)=3,8,3 gen=3 all=35 kv=35 status=1
+PASS ar no-stream
+PASS fixed tokens=3 first=284 exact=1 bytes(decoded,stream,context)=3,8,3 gen=3 all=35 kv=37 status=1
+PASS fixed no-stream
+PASS adaptive tokens=3 first=284 exact=1 bytes(decoded,stream,context)=3,8,3 gen=3 all=35 kv=37 status=1
+PASS adaptive no-stream
+PASS feedback tokens=3 first=284 exact=1 bytes(decoded,stream,context)=3,8,3 gen=3 all=35 kv=37 status=1
+PASS feedback no-stream

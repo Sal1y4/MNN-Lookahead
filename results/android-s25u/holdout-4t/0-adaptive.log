@@ -1,0 +1,21 @@
+LA_TRACE 21 1 4 3 3 0 0 15 839055 526
+
+RESULT {"case":"warmup","mode":"adaptive","threads":4,"draft":3,"limit":24,"prompt_tokens":22,"eos":false,"consistent":true,"wall_us":1025193,"decode_us":839738,"ttft_us":185338,"peak_kib":3025124,"ids":[1532,1845,23205,481,65908,30982,271,13048,7909,3554,1654,525,12035,311,21483,279,501,1936,315,279,6371,906,13,1205]}
+LA_TRACE 7 6 0 18 17 0 1 10 308444 868
+
+RESULT {"case":"log_copy","mode":"adaptive","threads":4,"draft":3,"limit":24,"prompt_tokens":52,"eos":false,"consistent":true,"wall_us":625130,"decode_us":309346,"ttft_us":315757,"peak_kib":3025124,"ids":[6500,18615,8145,25,12983,28,16,23,42294,28,17,1379,28,19,15,24,21,5820,624,17,15,17,21,12]}
+LA_TRACE 8 6 0 18 16 0 2 8 347510 666
+
+RESULT {"case":"cpp_complete","mode":"adaptive","threads":4,"draft":3,"limit":24,"prompt_tokens":41,"eos":false,"consistent":true,"wall_us":636466,"decode_us":348206,"ttft_us":288238,"peak_kib":3025124,"ids":[320,64,861,293,8,341,286,470,264,280,262,456,262,470,293,280,630,396,1932,3142,1548,264,11,526]}
+LA_TRACE 22 4 4 12 2 0 10 17 910105 384
+
+RESULT {"case":"json_edit","mode":"adaptive","threads":4,"draft":3,"limit":24,"prompt_tokens":45,"eos":false,"consistent":true,"wall_us":1213307,"decode_us":910586,"ttft_us":302691,"peak_kib":3025124,"ids":[330,307,788,23,19,11,330,2454,3252,2307,497,330,55505,788,16,11,330,8118,3252,14933,497,330,23582,3252]}
+LA_TRACE 23 6 14 18 1 0 17 39 964103 280
+
+RESULT {"case":"sequence","mode":"adaptive","threads":4,"draft":3,"limit":24,"prompt_tokens":42,"eos":false,"consistent":true,"wall_us":1276964,"decode_us":964496,"ttft_us":312439,"peak_kib":3025124,"ids":[220,16,23,11,220,17,15,11,220,17,17,11,220,17,19,11,220,17,21,11,220,17,23,11]}
+LA_TRACE 24 0 1 0 0 0 0 15 974989 742
+
+RESULT {"case":"zh_help","mode":"adaptive","threads":4,"draft":3,"limit":24,"prompt_tokens":23,"eos":false,"consistent":true,"wall_us":1192896,"decode_us":975836,"ttft_us":217007,"peak_kib":3025124,"ids":[3979,563,8997,102349,28311,102349,28311,102349,28311,102349,28311,102349,28311,102349,28311,102349,28311,102349,28311,102349,28311,102349,28311,102349]}
+LA_TRACE 22 1 5 3 2 0 1 21 901290 480
+
+RESULT {"case":"open_text","mode":"adaptive","threads":4,"draft":3,"limit":24,"prompt_tokens":25,"eos":false,"consistent":true,"wall_us":1054814,"decode_us":901869,"ttft_us":152871,"peak_kib":3025124,"ids":[576,4226,13798,389,279,3151,6534,13,4354,11,304,4586,11,279,1850,1616,311,10549,369,10968,4344,304,9104,374]}

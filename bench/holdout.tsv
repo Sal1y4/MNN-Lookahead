@@ -1,0 +1,7 @@
+warmup	A new build of the mobile app is ready for QA. Write a brief note to the team.\nSubject:
+log_copy	Copy the following log record verbatim.\n2026-05-15 INFO cache lookup completed: hits=18 misses=2 size=4096 bytes.\nCopy: 2026-05-15 INFO
+cpp_complete	int max_value(int a, int b) {\n    if (a > b) {\n        return a;\n    }\n    return b;\n}\n\nint max_value(int a, int b) {\n    if
+json_edit	Change the state from pending to ready and leave the other fields unchanged.\n{"job":"upload","id":83,"state":"pending","attempt":2,"owner":"mobile","priority":"normal"}\n{"job":"upload",
+sequence	Write the even numbers from 2 to 80 separated by commas.\n2, 4, 6, 8, 10, 12, 14, 16,
+zh_help	为什么离线语音输入有时比在线语音输入更快？请分别说明网络和本地计算的影响。\n答：
+open_text	A cyclist is planning a weekend trip across a mountain pass. What should they pack for sudden changes in the weather?\nAnswer:

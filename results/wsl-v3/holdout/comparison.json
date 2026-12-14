@@ -1,0 +1,126 @@
+{
+  "all_exact": true,
+  "failures": [],
+  "trials": [
+    {
+      "ar": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 13881395,
+        "tokens": 144
+      },
+      "fixed": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 10213090,
+        "tokens": 144
+      },
+      "adaptive": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 10788278,
+        "tokens": 144
+      },
+      "feedback": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 9615677,
+        "tokens": 144
+      }
+    },
+    {
+      "ar": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 13065624,
+        "tokens": 144
+      },
+      "fixed": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 9827566,
+        "tokens": 144
+      },
+      "adaptive": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 10334038,
+        "tokens": 144
+      },
+      "feedback": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 10364364,
+        "tokens": 144
+      }
+    },
+    {
+      "ar": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 13544095,
+        "tokens": 144
+      },
+      "fixed": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 11931448,
+        "tokens": 144
+      },
+      "adaptive": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 10453199,
+        "tokens": 144
+      },
+      "feedback": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 10093427,
+        "tokens": 144
+      }
+    },
+    {
+      "ar": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 15048653,
+        "tokens": 144
+      },
+      "fixed": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 9912218,
+        "tokens": 144
+      },
+      "adaptive": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 10357320,
+        "tokens": 144
+      },
+      "feedback": {
+        "warmup_exact": true,
+        "exact": 6,
+        "requests": 6,
+        "wall_us": 10667893,
+        "tokens": 144
+      }
+    }
+  ]
+}

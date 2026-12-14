@@ -1,0 +1,24 @@
+--- block ---
+serial predict[20] top1=4879 top2=3598 gap=2.70846176 max_abs_vs_serial=0.00000000
+serial predict[23] top1=1414 top2=2776 gap=0.06541824 max_abs_vs_serial=0.00000000
+full predict[20] top1=4879 top2=3598 gap=2.76649952 max_abs_vs_serial=0.23165643
+full predict[23] top1=1414 top2=2776 gap=0.04510117 max_abs_vs_serial=0.37627107
+Warning: module need new clone, cloning now.
+pair predict[20] top1=4879 top2=3598 gap=2.60001373 max_abs_vs_serial=0.22992289
+pair predict[23] top1=2776 top2=1414 gap=0.02410507 max_abs_vs_serial=0.33921850
+rollback predict[20] top1=4879 top2=3598 gap=2.76649952 max_abs_vs_serial=0.23165643
+rollback predict[23] top1=2776 top2=1414 gap=0.01573181 max_abs_vs_serial=0.24856949
+zero_tail predict[20] top1=4879 top2=3598 gap=2.76649952 max_abs_vs_serial=0.23165643
+zero_tail predict[23] top1=2776 top2=1414 gap=0.01573181 max_abs_vs_serial=0.24856949
+--- normal ---
+serial predict[20] top1=4879 top2=3598 gap=2.74254513 max_abs_vs_serial=0.00000000
+serial predict[23] top1=2776 top2=1414 gap=0.09803200 max_abs_vs_serial=0.00000000
+full predict[20] top1=4879 top2=3598 gap=2.74254417 max_abs_vs_serial=0.00003529
+full predict[23] top1=2776 top2=1414 gap=0.09802246 max_abs_vs_serial=0.00003624
+Warning: module need new clone, cloning now.
+pair predict[20] top1=4879 top2=3598 gap=2.74254417 max_abs_vs_serial=0.00003529
+pair predict[23] top1=2776 top2=1414 gap=0.09803581 max_abs_vs_serial=0.00001335
+rollback predict[20] top1=4879 top2=3598 gap=2.74254417 max_abs_vs_serial=0.00003529
+rollback predict[23] top1=2776 top2=1414 gap=0.09803581 max_abs_vs_serial=0.00001335
+zero_tail predict[20] top1=4879 top2=3598 gap=2.74254417 max_abs_vs_serial=0.00003529
+zero_tail predict[23] top1=2776 top2=1414 gap=0.09803581 max_abs_vs_serial=0.00001335

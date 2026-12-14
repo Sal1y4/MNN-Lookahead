@@ -1,0 +1,7 @@
+/build/
+/vendor/
+/model/
+/runs/
+__pycache__/
+*.pyc
+*.part

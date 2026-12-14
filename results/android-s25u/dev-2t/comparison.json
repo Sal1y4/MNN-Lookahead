@@ -1,0 +1,66 @@
+{
+  "all_exact": true,
+  "failures": [],
+  "trials": [
+    {
+      "ar": {
+        "warmup_exact": true,
+        "exact": 8,
+        "requests": 8,
+        "wall_us": 10657708,
+        "tokens": 192
+      },
+      "fixed": {
+        "warmup_exact": true,
+        "exact": 8,
+        "requests": 8,
+        "wall_us": 8852750,
+        "tokens": 192
+      },
+      "adaptive": {
+        "warmup_exact": true,
+        "exact": 8,
+        "requests": 8,
+        "wall_us": 13315726,
+        "tokens": 192
+      },
+      "feedback": {
+        "warmup_exact": true,
+        "exact": 8,
+        "requests": 8,
+        "wall_us": 10640990,
+        "tokens": 192
+      }
+    },
+    {
+      "ar": {
+        "warmup_exact": true,
+        "exact": 8,
+        "requests": 8,
+        "wall_us": 14590349,
+        "tokens": 192
+      },
+      "fixed": {
+        "warmup_exact": true,
+        "exact": 8,
+        "requests": 8,
+        "wall_us": 9096198,
+        "tokens": 192
+      },
+      "adaptive": {
+        "warmup_exact": true,
+        "exact": 8,
+        "requests": 8,
+        "wall_us": 10501477,
+        "tokens": 192
+      },
+      "feedback": {
+        "warmup_exact": true,
+        "exact": 8,
+        "requests": 8,
+        "wall_us": 11378390,
+        "tokens": 192
+      }
+    }
+  ]
+}

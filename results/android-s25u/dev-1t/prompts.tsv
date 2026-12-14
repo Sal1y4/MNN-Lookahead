@@ -1,0 +1,9 @@
+warmup	Write a short email to the engineering team about the next release.\nSubject:
+copy	Repeat the following line exactly:\nThe quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog.\nAnswer:\nThe quick brown
+code	def sum_array(values):\n    result = 0\n    for value in values:\n        result += value\n    return result\n\ndef sum_array(values):\n    result
+edit	Input: The blue bike is parked next to the green fence. The blue bike is clean and the green fence is tall.\nReplace blue with red.\nOutput: The red
+chat	Question: Why does the sky appear blue during the day but red at sunset?\nAnswer: The
+zh	请用通俗的语言解释为什么手机在长时间运行大语言模型时会发热，并给出三条优化建议。\n回答：
+count	Count up from 1 to 100. Use a single space between numbers.\n1 2 3 4 5 6 7 8 9
+explain	The processor in a phone can use the battery to run a model. It can also run a game and record a video. These tasks use a lot of power. Explain how this affects the temperature of the phone, and why the processor will slow down when it gets hot.\nAnswer: When
+rewrite	Rewrite the following sentence in simpler English. Do not copy the original wording.\nWhen the device is running a large model it can use a lot of power and the battery will not last for a long time. This is a problem for people who need to use their phone all day.\nSimplified:

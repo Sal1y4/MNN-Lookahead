@@ -1,0 +1,73 @@
+{
+  "all_exact": false,
+  "failures": [
+    {
+      "trial": 0,
+      "case": "explain",
+      "mode": "fixed",
+      "index": 15,
+      "ar": [
+        264
+      ],
+      "actual": [
+        11495
+      ]
+    },
+    {
+      "trial": 0,
+      "case": "warmup",
+      "mode": "adaptive",
+      "index": 23,
+      "ar": [
+        1414
+      ],
+      "actual": [
+        2776
+      ]
+    },
+    {
+      "trial": 0,
+      "case": "warmup",
+      "mode": "feedback",
+      "index": 23,
+      "ar": [
+        1414
+      ],
+      "actual": [
+        2776
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "ar": {
+        "warmup_exact": true,
+        "exact": 8,
+        "requests": 8,
+        "wall_us": 4950909,
+        "tokens": 192
+      },
+      "fixed": {
+        "warmup_exact": true,
+        "exact": 7,
+        "requests": 8,
+        "wall_us": 3556528,
+        "tokens": 192
+      },
+      "adaptive": {
+        "warmup_exact": false,
+        "exact": 8,
+        "requests": 8,
+        "wall_us": 3838754,
+        "tokens": 192
+      },
+      "feedback": {
+        "warmup_exact": false,
+        "exact": 8,
+        "requests": 8,
+        "wall_us": 3547674,
+        "tokens": 192
+      }
+    }
+  ]
+}

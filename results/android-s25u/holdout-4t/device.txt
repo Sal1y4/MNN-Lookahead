@@ -1,0 +1,32 @@
+SM-S938U1
+35
+SM8750
+{
+  "llm_model": "llm.mnn",
+  "llm_weight": "llm.mnn.weight",
+  "backend_type": "cpu",
+  "thread_num": 4,
+  "precision": "normal",
+  "memory": "normal",
+  "sampler_type": "mixed",
+  "mixed_samplers": [
+    "penalty",
+    "topK",
+    "topP",
+    "min_p",
+    "temperature"
+  ],
+  "temperature": 0.6,
+  "min_p": 0,
+  "tokenizer_file": "tokenizer.mtok",
+  "top_k": 20,
+  "top_p": 0.95,
+  "repetition_penalty": 1.1
+}
+87270360344f4cdd4e375056d474f2f100bed399191835e0307de3613b78c92c  lookahead_bench
+0cea10a228b823dafe0e3735955c5f6315992d19029e7a1fc6c43c49b6456de2  prompts.tsv
+b793eb8b0a2f97d3e70747d164ee5cd77f4d33e4a97fbc6dd7bbf0bcbb7e197b  model/config.json
+81bf8a623eeda0128be91bfaf1663bf8fbadbe0d3222a1990d12a7929880f019  model/llm.mnn
+546d4256db2b055e19079d18d48f7ca03a33bc760f8cf47e23d025df98300df0  model/llm_config.json
+259f6da772b8c3535a778455f3820f529d8ed8cc8c854d14b799917ed8d319d0  model/tokenizer.mtok
+47395a161f60e9aede2d86966a4067b388bdecd2759443ec2c8402b38e3442cd  model/llm.mnn.weight

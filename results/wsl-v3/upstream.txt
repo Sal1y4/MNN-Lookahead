@@ -1,0 +1,8 @@
+upstream
+RESULT {"case":"code","mode":"fixed","threads":4,"draft":3,"limit":1,"prompt_tokens":33,"eos":false,"consistent":false,"wall_us":154585,"decode_us":25104,"ttft_us":129362,"peak_kib":873068,"ids":[284,220,15,198]}
+
+fixed LA_TRACE 1 0 0 0 0 0 0 0 17587 0
+
+RESULT {"case":"code","mode":"fixed","threads":4,"draft":3,"limit":1,"prompt_tokens":33,"eos":false,"consistent":true,"wall_us":145920,"decode_us":17659,"ttft_us":128309,"peak_kib":873268,"ids":[284]}
+
+PASS upstream overflow reproduced and fixed prefix verified

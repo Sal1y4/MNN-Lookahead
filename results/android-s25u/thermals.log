@@ -1,0 +1,123 @@
+=== before-main-4t 2026-12-14T17:07:40+09:00 ===
+Thermal Status: 0
+	Temperature{mValue=42.4, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=22.4, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=30.8, mType=3, mName=SKIN, mStatus=0}
+	Temperature{mValue=29.4, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=24.1, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=28.1, mType=3, mName=SKIN, mStatus=0}
+	TemperatureThreshold{mType=2, mName=BAT, mHotThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, 55.0, 85.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+	TemperatureThreshold{mType=3, mName=SKIN, mHotThrottlingThresholds=[36.0, 38.0, 40.0, 42.0, 45.0, 60.0, 90.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+=== after-main-4t 2026-12-14T17:10:08+09:00 ===
+Thermal Status: 1
+	Temperature{mValue=42.4, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=22.4, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=38.1, mType=3, mName=SKIN, mStatus=1}
+	Temperature{mValue=56.0, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=29.5, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=38.6, mType=3, mName=SKIN, mStatus=1}
+	TemperatureThreshold{mType=2, mName=BAT, mHotThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, 55.0, 85.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+	TemperatureThreshold{mType=3, mName=SKIN, mHotThrottlingThresholds=[36.0, 38.0, 40.0, 42.0, 45.0, 60.0, 90.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+=== before-holdout-4t 2026-12-14T17:10:24+09:00 ===
+Thermal Status: 1
+	Temperature{mValue=42.4, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=22.4, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=38.1, mType=3, mName=SKIN, mStatus=1}
+	Temperature{mValue=43.3, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=29.8, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=36.4, mType=3, mName=SKIN, mStatus=1}
+	TemperatureThreshold{mType=2, mName=BAT, mHotThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, 55.0, 85.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+	TemperatureThreshold{mType=3, mName=SKIN, mHotThrottlingThresholds=[36.0, 38.0, 40.0, 42.0, 45.0, 60.0, 90.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+  level: 100
+  temperature: 298
+12-14 04:20:50.443  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:0, voltage:4284, temperature:267, online:5, charging_status:0, cycle_count:0, current_avg:-1261718, ps:false, hvc:false, current_event:0x20008000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+12-13 20:21:08.108  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:0, voltage:4350, temperature:277, online:5, charging_status:0, cycle_count:0, current_avg:-274218, ps:false, hvc:false, current_event:0x20008000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+=== after-holdout-4t 2026-12-14T17:13:20+09:00 ===
+Thermal Status: 1
+	Temperature{mValue=42.4, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=22.4, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=38.1, mType=3, mName=SKIN, mStatus=1}
+	Temperature{mValue=49.9, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=31.6, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=37.8, mType=3, mName=SKIN, mStatus=1}
+	TemperatureThreshold{mType=2, mName=BAT, mHotThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, 55.0, 85.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+	TemperatureThreshold{mType=3, mName=SKIN, mHotThrottlingThresholds=[36.0, 38.0, 40.0, 42.0, 45.0, 60.0, 90.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+  level: 100
+  temperature: 316
+12-13 20:52:30.088  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:0, charger_type:0, voltage:4370, temperature:222, online:5, charging_status:0, cycle_count:0, current_avg:1562, ps:false, hvc:false, current_event:0x20008000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+12-13 20:57:01.507  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:0, charger_type:0, voltage:4357, temperature:211, online:5, charging_status:0, cycle_count:0, current_avg:-13281, ps:false, hvc:false, current_event:0x20008000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+=== before-dev-2t 2026-12-14T17:13:36+09:00 ===
+Thermal Status: 1
+	Temperature{mValue=42.4, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=22.4, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=38.1, mType=3, mName=SKIN, mStatus=1}
+	Temperature{mValue=43.2, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=31.6, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=36.6, mType=3, mName=SKIN, mStatus=1}
+	TemperatureThreshold{mType=2, mName=BAT, mHotThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, 55.0, 85.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+	TemperatureThreshold{mType=3, mName=SKIN, mHotThrottlingThresholds=[36.0, 38.0, 40.0, 42.0, 45.0, 60.0, 90.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+  level: 100
+  temperature: 317
+12-13 20:52:30.088  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:0, charger_type:0, voltage:4370, temperature:222, online:5, charging_status:0, cycle_count:0, current_avg:1562, ps:false, hvc:false, current_event:0x20008000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+12-13 20:57:01.507  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:0, charger_type:0, voltage:4357, temperature:211, online:5, charging_status:0, cycle_count:0, current_avg:-13281, ps:false, hvc:false, current_event:0x20008000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+cpu0=2745600 cpu6=1017600 cpu7=1017600 
+=== after-dev-2t 2026-12-14T17:15:42+09:00 ===
+Thermal Status: 1
+	Temperature{mValue=42.4, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=22.4, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=38.1, mType=3, mName=SKIN, mStatus=1}
+	Temperature{mValue=49.2, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=32.3, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=37.8, mType=3, mName=SKIN, mStatus=1}
+	TemperatureThreshold{mType=2, mName=BAT, mHotThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, 55.0, 85.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+	TemperatureThreshold{mType=3, mName=SKIN, mHotThrottlingThresholds=[36.0, 38.0, 40.0, 42.0, 45.0, 60.0, 90.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+  level: 100
+  temperature: 323
+12-13 21:05:34.235  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:0, charger_type:0, voltage:4371, temperature:200, online:5, charging_status:0, cycle_count:0, current_avg:1562, ps:false, hvc:false, current_event:0x20008000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+12-14 00:05:31.067  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:0, voltage:4178, temperature:197, online:5, charging_status:0, cycle_count:0, current_avg:-1265625, ps:false, hvc:false, current_event:0x20008000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+cpu0=2745600 cpu6=1017600 cpu7=1017600 
+=== before-dev-1t 2026-12-14T17:15:42+09:00 ===
+Thermal Status: 1
+	Temperature{mValue=42.4, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=22.4, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=38.1, mType=3, mName=SKIN, mStatus=1}
+	Temperature{mValue=49.2, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=32.3, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=37.8, mType=3, mName=SKIN, mStatus=1}
+	TemperatureThreshold{mType=2, mName=BAT, mHotThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, 55.0, 85.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+	TemperatureThreshold{mType=3, mName=SKIN, mHotThrottlingThresholds=[36.0, 38.0, 40.0, 42.0, 45.0, 60.0, 90.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+  level: 100
+  temperature: 323
+12-13 21:05:34.235  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:0, charger_type:0, voltage:4371, temperature:200, online:5, charging_status:0, cycle_count:0, current_avg:1562, ps:false, hvc:false, current_event:0x20008000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+12-14 00:05:31.067  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:0, voltage:4178, temperature:197, online:5, charging_status:0, cycle_count:0, current_avg:-1265625, ps:false, hvc:false, current_event:0x20008000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+cpu0=2745600 cpu6=1017600 cpu7=1017600 
+=== after-dev-1t 2026-12-14T17:18:41+09:00 ===
+Thermal Status: 1
+	Temperature{mValue=42.4, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=22.4, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=38.1, mType=3, mName=SKIN, mStatus=1}
+	Temperature{mValue=49.5, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=32.5, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=37.9, mType=3, mName=SKIN, mStatus=1}
+	TemperatureThreshold{mType=2, mName=BAT, mHotThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, 55.0, 85.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+	TemperatureThreshold{mType=3, mName=SKIN, mHotThrottlingThresholds=[36.0, 38.0, 40.0, 42.0, 45.0, 60.0, 90.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+  level: 100
+  temperature: 325
+12-14 00:05:31.067  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:0, voltage:4178, temperature:197, online:5, charging_status:0, cycle_count:0, current_avg:-1265625, ps:false, hvc:false, current_event:0x20008000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+12-14 00:05:51.317  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:0, voltage:4172, temperature:212, online:5, charging_status:0, cycle_count:0, current_avg:-1794531, ps:false, hvc:false, current_event:0x20008000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+cpu0=3072000 cpu6=1017600 cpu7=1017600 
+=== before-dev-8t 2026-12-14T17:18:41+09:00 ===
+Thermal Status: 1
+	Temperature{mValue=42.4, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=22.4, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=38.1, mType=3, mName=SKIN, mStatus=1}
+	Temperature{mValue=49.5, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=32.5, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=37.9, mType=3, mName=SKIN, mStatus=1}
+	TemperatureThreshold{mType=2, mName=BAT, mHotThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, 55.0, 85.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+	TemperatureThreshold{mType=3, mName=SKIN, mHotThrottlingThresholds=[36.0, 38.0, 40.0, 42.0, 45.0, 60.0, 90.0], mColdThrottlingThresholds=[NaN, NaN, NaN, NaN, NaN, NaN, NaN]}
+  level: 100
+  temperature: 325
+12-14 00:05:31.067  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:0, voltage:4178, temperature:197, online:5, charging_status:0, cycle_count:0, current_avg:-1265625, ps:false, hvc:false, current_event:0x20008000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+12-14 00:05:51.317  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:false, usb:true, wireless:false, pogo:false, misc:0x10010000, charge_type:1, charger_type:0, voltage:4172, temperature:212, online:5, charging_status:0, cycle_count:0, current_avg:-1794531, ps:false, hvc:false, current_event:0x20008000, mcc:0, mcv:0, cc:4925000, present:true, scale:100, technology:Li-ion, protection:0
+cpu0=2745600 cpu6=1017600 cpu7=1017600 
